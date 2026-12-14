@@ -1,5 +1,5 @@
-transformers>=4.40.0
-gradio>=4.44.1
+transformers>=4.40.0,<5.0.0
+gradio>=4.44.1,<6.0.0
 torch
 chardet>=5.0
 hf-xet
